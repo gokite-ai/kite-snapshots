@@ -1,0 +1,7 @@
+# runtime node data (can get to tens of GiB)
+data/
+
+# downloaded snapshot artifacts
+*.tar.zst
+*.tar.zst.sha256
+latest
