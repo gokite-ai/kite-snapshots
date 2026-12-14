@@ -1,5 +1,12 @@
 # kite-snapshots
 
+> [!WARNING]
+> **Retired.** Kite no longer publishes public mainnet snapshots. The last
+> file expires from `snapshots.gokite.ai` on 2026-12-20, and after that the
+> links below return 404. To run a node, follow
+> [Mainnet Node Operations](https://docs.gokite.ai/kite-chain/7-kite-node/mainnet-node-operations):
+> a new node syncs from the network on its own.
+
 Public snapshots of the Kite mainnet chain data. Use them to bootstrap a
 Kite node in minutes instead of the ~40 minutes a cold sync would take.
 
